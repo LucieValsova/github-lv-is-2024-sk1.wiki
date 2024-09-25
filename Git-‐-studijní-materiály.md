@@ -1,1 +1,6 @@
-Welcome to the github-lv-is-2024-sk1 wiki!
+## Základní Git příkazy
+- git clone
+- git fetch
+- git branch
+- git push
+- git pull
